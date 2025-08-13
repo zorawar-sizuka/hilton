@@ -49,7 +49,7 @@ const MobileBottomNavItem = ({ item }) => (
 export default function AwwwardsDashboardTwoPage() {
     const [isMenuOpen, setMenuOpen] = useState(false);
     const userName = "Sita Sharma";
-    const userImage = "/profile/user-avatar.jpeg";
+    // const userImage = "/profile/user-avatar.jpeg";
   
     return (
         <div className="bg-[#F7F8FA] min-h-screen font-sans text-gray-800 md:flex">
@@ -92,7 +92,7 @@ export default function AwwwardsDashboardTwoPage() {
                     <div className="flex justify-between items-center">
                         <div className="md:hidden"><button onClick={() => setMenuOpen(true)} className="p-2"><Menu size={28}/></button></div>
                         <div><h1 className="text-3xl font-bold">खेतको आँखा</h1><p className="text-gray-500">Live Farm View</p></div>
-                        <div className="hidden md:block"><Image src={userImage} width={56} height={56} alt="User" className="rounded-full object-cover"/></div>
+                        {/* <div className="hidden md:block"><Image src={userImage} width={56} height={56} alt="User" className="rounded-full object-cover"/></div> */}
                         <div className="md:hidden"><button className="relative"><Bell size={28}/><span className="absolute top-0 right-0 w-2 h-2 bg-red-500 rounded-full"></span></button></div>
                     </div>
                 </motion.div>
