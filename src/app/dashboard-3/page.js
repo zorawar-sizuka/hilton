@@ -93,7 +93,8 @@ export default function AwwwardsAnalyticsPage() {
             <main className="w-full p-4 sm:p-6 lg:p-8 pb-24 md:pb-8">
                 <motion.div initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}>
                     <div className="flex justify-between items-center mb-8">
-                        <div><h1 className="text-3xl font-bold">विश्लेषण (Analytics)</h1><p className="text-gray-500">Your farm's performance over time.</p></div>
+                        <div><h1 className="text-3xl font-bold">विश्लेषण (Analytics)</h1><p className="text-gray-500">Your farm&apos;s performance over time.</p>
+                        </div>
                         <div className="hidden md:flex items-center bg-gray-200/70 rounded-lg p-1">
                             {filterButtons.map(filter => <button key={filter.value} onClick={() => setTimeFilter(filter.value)} className={`px-4 py-1.5 rounded-md text-sm font-semibold transition-colors ${timeFilter === filter.value ? 'bg-white text-gray-800 shadow-sm' : 'text-gray-500 hover:text-gray-800'}`}>{filter.label}</button>)}
                         </div>

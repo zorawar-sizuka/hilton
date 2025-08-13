@@ -125,7 +125,9 @@ export default function AwwwardsDashboardPage() {
                 </div>
                 <div>
                     <h1 className="text-2xl md:text-3xl font-bold">नमस्कार, {userName.split(' ')[0]}!</h1>
-                    <p className="text-gray-500">Here is your farm's summary.</p>
+                    {/* <p className="text-gray-500">Here is your farm's summary.</p> */} 
+                    
+<p className="text-gray-500">Here is your farm&apos;s summary.</p>
                 </div>
                 <div className="hidden md:block">
                     {/* <Image src={userImage} width={56} height={56} alt="User" className="rounded-full object-cover"/> */}
