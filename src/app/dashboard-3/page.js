@@ -69,7 +69,7 @@ export default function AwwwardsAnalyticsPage() {
     const [isMenuOpen, setMenuOpen] = useState(false);
     const [timeFilter, setTimeFilter] = useState('YTD');
     const userName = "Sita Sharma";
-    const userImage = "/profile/user-avatar.jpeg";
+    // const userImage = "/profile/user-avatar.jpeg";
   
     return (
         <div className="bg-[#F7F8FA] min-h-screen font-sans text-gray-800 md:flex">

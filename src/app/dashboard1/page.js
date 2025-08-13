@@ -62,7 +62,7 @@ const fadeInUp = {
 export default function AwwwardsDashboardPage() {
   const [isMenuOpen, setMenuOpen] = useState(false);
   const userName = "Sita Sharma";
-  const userImage = "https://images.pexels.com/photos/4156291/pexels-photo-4156291.jpeg?auto=compress&cs=tinysrgb&w=800";
+//   const userImage = "https://images.pexels.com/photos/4156291/pexels-photo-4156291.jpeg?auto=compress&cs=tinysrgb&w=800";
 
   return (
     <div className="bg-[#F7F8FA] min-h-screen font-sans text-gray-800 md:flex">
